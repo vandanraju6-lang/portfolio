@@ -44,9 +44,9 @@ function App() {
       </section>
       <section id="contact" style={{ padding: '50px 20px' }}>
         <h2>Contact</h2>
-        <p>Email: vandana@example.com</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
-        <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+        <p>Email: vandanraju6@gmail.com</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/vandan raju medida" target="_blank">linkedin.com/in/yourprofile</a></p>
+        <p>GitHub: <a href="https://github.com/vandanraju6-lang" target="_blank">github.com/yourusername</a></p>
       </section>
     </div>
   );
